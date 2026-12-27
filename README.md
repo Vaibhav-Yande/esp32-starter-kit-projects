@@ -1,2 +1,13 @@
-# esp32-starter-kit-projects
-Hands-on embedded systems and IoT projects using ESP32S and Arduino IDE
+# ESP32 Starter Kit Projects
+
+Hands-on embedded systems and IoT projects built using an **ESP32S (NodeMCU-32S / CP2102)** development board and Arduino IDE.
+
+## Projects
+
+| # | Project | Main Components | Status |
+|---|---|---|---|
+| 01 | [Blink 5 Times](./01-blink-5-times/) | Onboard LED (GPIO 2) | Done |
+
+## Hardware & Software
+- **Board:** ESP32S (NodeMCU-32S)
+- **IDE:** Arduino IDE 2.x
