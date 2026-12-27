@@ -7,6 +7,7 @@ Hands-on embedded systems and IoT projects built using an **ESP32S (NodeMCU-32S 
 | # | Project | Main Components | Status |
 |---|---|---|---|
 | 01 | [Blink 5 Times](./01-blink-5-times/) | Onboard LED (GPIO 2) | Done |
+| 02 | [Wi-Fi LED Web Server](./02-wifi-led-web-server/) | ESP32 Wi-Fi + Onboard LED (GPIO 2) | Done |
 
 ## Hardware & Software
 - **Board:** ESP32S (NodeMCU-32S)
